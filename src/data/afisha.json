@@ -1,5 +1,15 @@
 [
 	{
+		"date": "2027-01-24",
+		"time": "19:30",
+		"play_id": 17,
+		"play_sid": "vnhbd",
+		"stage_sid": "ost",
+		"free_place": true,
+		"premiere": true,
+		"prices": ["standart_21", "reduce_12"]
+	},
+	{
 		"date": "2026-12-20",
 		"time": "19:30",
 		"play_id": 17,
