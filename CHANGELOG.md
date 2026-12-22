@@ -1,3 +1,10 @@
+## [1.14.11](https://github.com/bogolepov/antrepriza-astro/compare/v1.14.10...v1.14.11) (2026-12-22)
+
+
+### Bug Fixes
+
+* some content updates ([df314db](https://github.com/bogolepov/antrepriza-astro/commit/df314dbee541a58b35e94a3a7c180dbe2cff58c0))
+
 ## [1.14.10](https://github.com/bogolepov/antrepriza-astro/compare/v1.14.9...v1.14.10) (2026-12-14)
 
 
