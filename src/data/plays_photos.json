@@ -134,6 +134,21 @@
 		"people": [103, 108, 124, 130, 135, 132, 133]
 	},
 
+	{ "filename": "DSCF0342.jpg", "is_landscape": true, "suffix": "n32", "author": 5, "people": [159, 157] },
+	{ "filename": "DSCF0293.jpg", "is_landscape": true, "suffix": "n32", "author": 5, "people": [157, 159] },
+	{ "filename": "DSCF0312.jpg", "is_landscape": true, "suffix": "n32", "author": 5, "people": [159] },
+	{ "filename": "DSCF0308.jpg", "is_landscape": true, "suffix": "n32", "author": 5, "people": [157, 159] },
+	{ "filename": "DSCF0358.jpg", "is_landscape": true, "suffix": "n32", "author": 5, "people": [100, 103] },
+	{ "filename": "DSCF0361.jpg", "is_landscape": true, "suffix": "n32", "author": 5, "people": [157, 159, 103] },
+	{ "filename": "DSCF0386.jpg", "is_landscape": true, "suffix": "n32", "author": 5, "people": [100, 159] },
+	{ "filename": "DSCF0392.jpg", "is_landscape": true, "suffix": "n32", "author": 5, "people": [100] },
+	{ "filename": "DSCF0421.jpg", "is_landscape": true, "suffix": "n32", "author": 5, "people": [100, 103] },
+	{ "filename": "DSCF0451.jpg", "is_landscape": true, "suffix": "n32", "author": 5, "people": [100, 159] },
+	{ "filename": "DSCF0472.jpg", "is_landscape": true, "suffix": "n32", "author": 5, "people": [100, 103, 157] },
+	{ "filename": "DSCF0315.jpg", "is_landscape": true, "suffix": "n32", "author": 5, "people": [157, 159] },
+	{ "filename": "DSCF0475.jpg", "is_landscape": true, "suffix": "n32", "author": 5, "people": [103, 157] },
+	{ "filename": "DSCF0519.jpg", "is_landscape": true, "suffix": "n32", "author": 5, "people": [100] },
+
 	{ "filename": "DSC_7419.jpg", "is_landscape": true, "suffix": "n32", "author": 5, "people": [118, 119] },
 	{ "filename": "DSC_7442.jpg", "is_landscape": true, "suffix": "n32", "author": 5, "people": [100, 103] },
 	{ "filename": "DSC_7432.jpg", "is_landscape": true, "suffix": "n32", "author": 5, "people": [118, 119] },
